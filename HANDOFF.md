@@ -36,7 +36,7 @@
 
 ## 4. 仓库环境约定
 
-- 工作区：`C:\Users\chaizedong\OneDrive\ドキュメント\Trae-CN\temp_20261101_01\PowerContext-bigheart-2026`。
+- 工作区：`<local-workspace>/PowerContext-bigheart-2026`。
 - Git 提交身份（本仓库专用，勿改全局配置）：
   `git -c user.name="chaizedong73-arch" -c user.email="248132368+chaizedong73-arch@users.noreply.github.com" commit ...`
 - 提交信息用临时文件 `-F`（Windows PowerShell 不支持 heredoc）。

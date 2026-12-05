@@ -8,4 +8,4 @@ VENV_PY="${HB_VENV_PY:-$HOME/handoff-bridge-venv/bin/python}"
 export MULTI_AI_COLLECTION="${MULTI_AI_COLLECTION:-multi_ai_events}"
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 cd "$BACKEND_DIR"
-exec "$VENV_PY" -m uvicorn main:app --host 0.0.0.0 --port "${BRIDGE_PORT:-8765}"
+exec "$VENV_PY" -m uvicorn main:app --host "${BRIDGE_HOST:-127.0.0.1}" --port "${BRIDGE_PORT:-8765}"
