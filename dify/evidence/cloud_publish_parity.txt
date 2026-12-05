@@ -1,8 +1,8 @@
 # 提交文件 ↔ 云端发布版本 一致性取证
 # 生成：tools/cloud_publish_parity.py   取样时间 2026-11-06T21:59:33+0800
 # 云端产物从控制台接口取回，放在仓库外：
-#   CLOUD_APP_YAML      = /mnt/c/Users/chaizedong/AppData/Local/Programs/Qoder CN/scratch/cloud_export_app.yaml
-#   CLOUD_PUBLISHED_JSON= /mnt/c/Users/chaizedong/AppData/Local/Programs/Qoder CN/scratch/cloud_published_workflow.json
+#   CLOUD_APP_YAML      = <USER_HOME>/AppData/Local/Programs/Qoder CN/scratch/cloud_export_app.yaml
+#   CLOUD_PUBLISHED_JSON= <USER_HOME>/AppData/Local/Programs/Qoder CN/scratch/cloud_published_workflow.json
 # 约定：隧道域名一律打码；App API 密钥、玩家 scope 都不写进这份文件。
 
 == 1. 文件层面

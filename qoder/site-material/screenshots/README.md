@@ -11,8 +11,8 @@
 
 ```bash
 # WSL2 Ubuntu 内
-cd /mnt/c/Users/chaizedong/OneDrive/ドキュメント/Trae-CN/temp_20261101_01/PowerContext-bigheart-2026
-export SEEKDB_PATH=/home/chaizedong/recallloop-data/seekdb
+cd <local-workspace>/PowerContext-bigheart-2026
+export SEEKDB_PATH=~/recallloop-data/seekdb
 export POWERCONTEXT_URL=http://127.0.0.1:8000
 export POWERCONTEXT_SCOPE_ID=scp_4y5bypa0y6njp369ykn7btggvt
 # 先确保 PowerContext Server 已运行：powercontext server run

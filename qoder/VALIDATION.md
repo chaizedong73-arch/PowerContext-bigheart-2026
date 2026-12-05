@@ -61,7 +61,7 @@
 
 ## 5. 执行记录（阶段 5 回填）
 
-运行环境：WSL2 Ubuntu，pyseekdb 1.4.0.post1（嵌入式，`SEEKDB_PATH=/home/chaizedong/recallloop-data/seekdb`，非 /mnt/c）；PowerContext Server 1.2.0（`http://127.0.0.1:8000`）；应用 uvicorn `127.0.0.1:8100`；scope `scp_4y5bypa0y6njp369ykn7btggvt`；嵌入器 local（384 维确定性哈希，无 API Key）。
+运行环境：WSL2 Ubuntu，pyseekdb 1.4.0.post1（嵌入式，`SEEKDB_PATH=~/recallloop-data/seekdb`，非 /mnt/c）；PowerContext Server 1.2.0（`http://127.0.0.1:8000`）；应用 uvicorn `127.0.0.1:8100`；scope `scp_4y5bypa0y6njp369ykn7btggvt`；嵌入器 local（384 维确定性哈希，无 API Key）。
 
 | 编号 | 执行时间 | 结果 | 证据文件 |
 | --- | --- | --- | --- |

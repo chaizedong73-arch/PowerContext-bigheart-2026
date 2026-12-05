@@ -7,7 +7,7 @@
   "ok": true,
   "stats": {
     "engine": "seekdb(embedded)",
-    "dbPath": "/home/chaizedong/dify-archive-data/seekdb",
+    "dbPath": "~/dify-archive-data/seekdb",
     "collection": "ghost_archive",
     "dimension": 384,
     "indexes": {

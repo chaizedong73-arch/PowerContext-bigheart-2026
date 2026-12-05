@@ -55,7 +55,7 @@ END_POWERCONTEXT_PREPARED_CONTEXT_V1
 
 === evidence bundle -> json
 [pc] base=http://127.0.0.1:8000
-[pc] evidence -> /mnt/c/Users/chaizedong/Desktop/项目实践/PowerContext-ecosystem-wt/dify/evidence/pc_memory_bundle.json
+[pc] evidence -> <USER_HOME>/Desktop/项目实践/PowerContext-ecosystem-wt/dify/evidence/pc_memory_bundle.json
 bundle_written
 
 === seed an old-player history for A-DEMO-7

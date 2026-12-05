@@ -81,4 +81,4 @@ bash install.sh                      # venv + 依赖 + 嵌入模型(int8) + 自�
 | seekdb 模式 | 同上 | ✅ 真实 pyseekdb+ST：`written=12`；简报同 2425 bytes/4 引用；检索命中 2 条 | `demo-brief-seekdb.md` |
 | PowerContext（真实 Server 1.2.0） | 同上 | ✅ 双轮：第 1 次 `[pc] PowerContext 已记录 entry=… artifact=handoff`；第 2 次「历史交接记忆命中 4 条」且简报头部展示 | `demo-brief-powercontext-run1.md` / `-run2.md` |
 
-回归评测（改动后重跑）：3 用例 **94.6/100**（window 100 / proc 90.6 / bidu 93.3），与改动前一致。
+回归评测（改动后重跑）：3 用例 **94.6/100**（window 100 / proc 90.6 / media 93.3），与改动前一致。

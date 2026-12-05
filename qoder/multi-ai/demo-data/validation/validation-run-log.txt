@@ -8,7 +8,7 @@
 light 模式：
 ```
 [import] corpus=demo-data/sample-corpus.jsonl
-[import] seekdb=/home/chaizedong/multi-ai-data/comp-validate-light/seekdb  collection=hb_validate_light  embed=onnx/384d
+[import] seekdb=~/multi-ai-data/comp-validate-light/seekdb  collection=hb_validate_light  embed=onnx/384d
 [import] {"ok": true, "corpus": "demo-data/sample-corpus.jsonl", "written": 12, "skipped": 0,
           "byKind": {"message": 7, "change": 3, "session": 2}, "collectionCount": 12, "updated": 0,
           "storePath": ".../comp-validate-light/light", "embeddingProvider": "onnx", "storeProvider": "light"}
@@ -19,7 +19,7 @@ light 模式：
 
 seekdb 模式（MULTI_AI_STORE=seekdb，真实 pyseekdb + ST 嵌入）：
 ```
-[import] seekdb=/home/chaizedong/multi-ai-data/comp-validate-seekdb/seekdb  collection=hb_validate_seekdb  embed=local/384d
+[import] seekdb=~/multi-ai-data/comp-validate-seekdb/seekdb  collection=hb_validate_seekdb  embed=local/384d
 [import] {"ok": true, "written": 12, "byKind": {"message": 7, "change": 3, "session": 2}, "collectionCount": 12,
           "seekdbPath": ".../comp-validate-seekdb/seekdb", "embeddingProvider": "local"}
 [stats] {"collection": "hb_validate_seekdb", "count": 12, ...}
@@ -88,6 +88,6 @@ Server：`powercontext server run --host 127.0.0.1 --port 8000 --no-env-file`（
 case          total     open     fact    noise     path   struct
 window        100.0      100%      100%      100%      100%      100%
 proc           90.6       83%       86%      100%      100%      100%
-bidu           93.3      100%      100%       67%      100%      100%
+media           93.3      100%      100%       67%      100%      100%
 平均总分: 94.6 / 100
 ```
